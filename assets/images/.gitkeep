@@ -1,0 +1,15 @@
+# Place your images here
+
+## Image Structure:
+- profile.jpg (or .png) - Your profile picture (recommended: 300x300px or larger, square)
+- project1.jpg (or .png) - First project image (recommended: 400x300px or larger)
+- project2.jpg (or .png) - Second project image
+- project3.jpg (or .png) - Third project image
+- project4.jpg (or .png) - Fourth project image
+
+## Supported formats:
+- .jpg / .jpeg
+- .png
+- .webp
+- .svg
+
